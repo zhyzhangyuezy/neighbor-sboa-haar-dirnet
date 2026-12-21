@@ -1,0 +1,8 @@
+# Python 3.13.9. Install the CPU torch==2.15.0 wheel separately.
+numpy==2.5.4
+matplotlib==3.11.2
+scipy==1.18.1
+PyWavelets==1.10.0
+Pillow==13.0.0
+einops==0.8.2
+reformer-pytorch==1.4.4

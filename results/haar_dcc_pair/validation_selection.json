@@ -1,0 +1,251 @@
+{
+  "selected": "DCC + Haar 1",
+  "ablated": "Haar without DCC",
+  "protocol_sha256": "3c23df72535700415917efa0bdae73943f1eee302a2cbd4fef45f84a58fcb935",
+  "validation_mean_RMSE_pp": {
+    "DCC + Haar 1": 0.6820663802729299,
+    "Haar without DCC": 0.7588685227453582
+  },
+  "test_checkpoints": [
+    {
+      "encoder": "DCC + Haar 1",
+      "battery": "CS2_35",
+      "seed": 101,
+      "best_epoch": 48,
+      "parameters": 2099,
+      "RMSE_pp": 0.6217180470271754,
+      "checkpoint": "checkpoints/DCC + Haar 1/CS2_35_101.pt",
+      "checkpoint_sha256": "03d5c1eb8b438d22da153eba33aa160a3b989bb31339e288c208f6264d3a45ca"
+    },
+    {
+      "encoder": "DCC + Haar 1",
+      "battery": "CS2_35",
+      "seed": 211,
+      "best_epoch": 118,
+      "parameters": 2099,
+      "RMSE_pp": 0.5909989060117331,
+      "checkpoint": "checkpoints/DCC + Haar 1/CS2_35_211.pt",
+      "checkpoint_sha256": "be981a2f5b023053ab06c728edeb15472dba9a2316e1c704ce9901ddf4bd7fed"
+    },
+    {
+      "encoder": "DCC + Haar 1",
+      "battery": "CS2_35",
+      "seed": 307,
+      "best_epoch": 115,
+      "parameters": 2099,
+      "RMSE_pp": 0.5744120417170887,
+      "checkpoint": "checkpoints/DCC + Haar 1/CS2_35_307.pt",
+      "checkpoint_sha256": "3cad0a0d924d1adc8f5fd2e8080b90b8aca3b02d501577af0e959a5a2fa2a333"
+    },
+    {
+      "encoder": "DCC + Haar 1",
+      "battery": "CS2_36",
+      "seed": 101,
+      "best_epoch": 119,
+      "parameters": 5891,
+      "RMSE_pp": 0.7928063164091802,
+      "checkpoint": "checkpoints/DCC + Haar 1/CS2_36_101.pt",
+      "checkpoint_sha256": "fd49abc9682d3cb907ad6531019e0da9c088403e6d22bfa9d663d08a6bd52113"
+    },
+    {
+      "encoder": "DCC + Haar 1",
+      "battery": "CS2_36",
+      "seed": 211,
+      "best_epoch": 61,
+      "parameters": 5891,
+      "RMSE_pp": 0.7883648370875271,
+      "checkpoint": "checkpoints/DCC + Haar 1/CS2_36_211.pt",
+      "checkpoint_sha256": "d8a4f1c3a86c3bb48b56e0579d9f2889cf2c8a3bd39fffc4b0459a875c0a39be"
+    },
+    {
+      "encoder": "DCC + Haar 1",
+      "battery": "CS2_36",
+      "seed": 307,
+      "best_epoch": 117,
+      "parameters": 5891,
+      "RMSE_pp": 0.7988562707598605,
+      "checkpoint": "checkpoints/DCC + Haar 1/CS2_36_307.pt",
+      "checkpoint_sha256": "5337070357e1c6bd9af68774b4bca983e95d53930261ffc6a48659b8da057c65"
+    },
+    {
+      "encoder": "DCC + Haar 1",
+      "battery": "CS2_37",
+      "seed": 101,
+      "best_epoch": 105,
+      "parameters": 9035,
+      "RMSE_pp": 0.7712011673481358,
+      "checkpoint": "checkpoints/DCC + Haar 1/CS2_37_101.pt",
+      "checkpoint_sha256": "70939077a5d1d88c974aecc16a4b57d9bc96995d6c3cf4c65f60c8e06c91cd22"
+    },
+    {
+      "encoder": "DCC + Haar 1",
+      "battery": "CS2_37",
+      "seed": 211,
+      "best_epoch": 71,
+      "parameters": 9035,
+      "RMSE_pp": 0.7686555956649029,
+      "checkpoint": "checkpoints/DCC + Haar 1/CS2_37_211.pt",
+      "checkpoint_sha256": "bad477a1b92071696c30f13a278a01f084cf2a6b2632d039f8c1ea39721a4a83"
+    },
+    {
+      "encoder": "DCC + Haar 1",
+      "battery": "CS2_37",
+      "seed": 307,
+      "best_epoch": 118,
+      "parameters": 9035,
+      "RMSE_pp": 0.7113849431065306,
+      "checkpoint": "checkpoints/DCC + Haar 1/CS2_37_307.pt",
+      "checkpoint_sha256": "8b5871a5675346d2c0481ea51e702ef8733ab52d1d0a29b68170b29bd84fd2c1"
+    },
+    {
+      "encoder": "DCC + Haar 1",
+      "battery": "CS2_38",
+      "seed": 101,
+      "best_epoch": 118,
+      "parameters": 7235,
+      "RMSE_pp": 0.5878872299100615,
+      "checkpoint": "checkpoints/DCC + Haar 1/CS2_38_101.pt",
+      "checkpoint_sha256": "f6314ad72550e98002df23cbd5a315e582945911920c33939964e9e39d92b26d"
+    },
+    {
+      "encoder": "DCC + Haar 1",
+      "battery": "CS2_38",
+      "seed": 211,
+      "best_epoch": 120,
+      "parameters": 7235,
+      "RMSE_pp": 0.6176186552129972,
+      "checkpoint": "checkpoints/DCC + Haar 1/CS2_38_211.pt",
+      "checkpoint_sha256": "03d93b89c39194f81524030cc3f1f4f6b82386c6fb2fbd61f7d91c4d8c956946"
+    },
+    {
+      "encoder": "DCC + Haar 1",
+      "battery": "CS2_38",
+      "seed": 307,
+      "best_epoch": 87,
+      "parameters": 7235,
+      "RMSE_pp": 0.5608925530199673,
+      "checkpoint": "checkpoints/DCC + Haar 1/CS2_38_307.pt",
+      "checkpoint_sha256": "74057483e570d254b7f4cff6c8ab860754fe3c3ce0a2a45246fa8c93aeea3291"
+    },
+    {
+      "encoder": "Haar without DCC",
+      "battery": "CS2_35",
+      "seed": 101,
+      "best_epoch": 40,
+      "parameters": 1571,
+      "RMSE_pp": 0.6189173578268305,
+      "checkpoint": "checkpoints/Haar without DCC/CS2_35_101.pt",
+      "checkpoint_sha256": "7fd9e118a569f7e62802bce5d228639d6fec61990eaad14142d2e0c235d5a5a6"
+    },
+    {
+      "encoder": "Haar without DCC",
+      "battery": "CS2_35",
+      "seed": 211,
+      "best_epoch": 57,
+      "parameters": 1571,
+      "RMSE_pp": 0.6349097971767148,
+      "checkpoint": "checkpoints/Haar without DCC/CS2_35_211.pt",
+      "checkpoint_sha256": "9e1ecb24e67273a66707a46ba944e5bb325a1adc8b28e6f0d1507b24fad3bd4e"
+    },
+    {
+      "encoder": "Haar without DCC",
+      "battery": "CS2_35",
+      "seed": 307,
+      "best_epoch": 60,
+      "parameters": 1571,
+      "RMSE_pp": 0.6417360896714212,
+      "checkpoint": "checkpoints/Haar without DCC/CS2_35_307.pt",
+      "checkpoint_sha256": "42719e7e29d832a4b55c571af97d85067d833a43dbe232903cd354b677c3fac6"
+    },
+    {
+      "encoder": "Haar without DCC",
+      "battery": "CS2_36",
+      "seed": 101,
+      "best_epoch": 41,
+      "parameters": 4883,
+      "RMSE_pp": 0.9115000119491647,
+      "checkpoint": "checkpoints/Haar without DCC/CS2_36_101.pt",
+      "checkpoint_sha256": "7c1013f392ca3196b216bcf964e9b35276e5455ff4fee4ad98d124aadb11f2f0"
+    },
+    {
+      "encoder": "Haar without DCC",
+      "battery": "CS2_36",
+      "seed": 211,
+      "best_epoch": 40,
+      "parameters": 4883,
+      "RMSE_pp": 0.8918104367193848,
+      "checkpoint": "checkpoints/Haar without DCC/CS2_36_211.pt",
+      "checkpoint_sha256": "2a5e4b7429f32c4f9a8798f9235a15daa381f0a8b261a1fe70a4a83718fe4540"
+    },
+    {
+      "encoder": "Haar without DCC",
+      "battery": "CS2_36",
+      "seed": 307,
+      "best_epoch": 38,
+      "parameters": 4883,
+      "RMSE_pp": 0.9245466373163248,
+      "checkpoint": "checkpoints/Haar without DCC/CS2_36_307.pt",
+      "checkpoint_sha256": "a9fb97c121b8dc3bf5989572c1edd4c125861405a63940569af888f8de4d3ce6"
+    },
+    {
+      "encoder": "Haar without DCC",
+      "battery": "CS2_37",
+      "seed": 101,
+      "best_epoch": 73,
+      "parameters": 5147,
+      "RMSE_pp": 0.7987789354604539,
+      "checkpoint": "checkpoints/Haar without DCC/CS2_37_101.pt",
+      "checkpoint_sha256": "4df21a5474e9e67c3d8149482385d182d77abe54c180e42cdf95c73a05efa98b"
+    },
+    {
+      "encoder": "Haar without DCC",
+      "battery": "CS2_37",
+      "seed": 211,
+      "best_epoch": 46,
+      "parameters": 5147,
+      "RMSE_pp": 0.7833834608185742,
+      "checkpoint": "checkpoints/Haar without DCC/CS2_37_211.pt",
+      "checkpoint_sha256": "2d6ff18dc5e7a33e4209575575595382254eed19a287b7fa2b1dd969d86faf53"
+    },
+    {
+      "encoder": "Haar without DCC",
+      "battery": "CS2_37",
+      "seed": 307,
+      "best_epoch": 116,
+      "parameters": 5147,
+      "RMSE_pp": 0.7511637335076738,
+      "checkpoint": "checkpoints/Haar without DCC/CS2_37_307.pt",
+      "checkpoint_sha256": "1e058951a88ff53e8d2ef2e49b0422fa067e438e1f4fa81251e7e79d926fcde5"
+    },
+    {
+      "encoder": "Haar without DCC",
+      "battery": "CS2_38",
+      "seed": 101,
+      "best_epoch": 65,
+      "parameters": 5147,
+      "RMSE_pp": 0.7098480105100637,
+      "checkpoint": "checkpoints/Haar without DCC/CS2_38_101.pt",
+      "checkpoint_sha256": "743894c38406a8e4927fb718a0920953a4a86c50f0a456cd57f6731af5b134fd"
+    },
+    {
+      "encoder": "Haar without DCC",
+      "battery": "CS2_38",
+      "seed": 211,
+      "best_epoch": 30,
+      "parameters": 5147,
+      "RMSE_pp": 0.720673470406129,
+      "checkpoint": "checkpoints/Haar without DCC/CS2_38_211.pt",
+      "checkpoint_sha256": "030d1e4688a1d7972b9db7c1cb467de6482dafe7c3d95715ed78cb9701140c68"
+    },
+    {
+      "encoder": "Haar without DCC",
+      "battery": "CS2_38",
+      "seed": 307,
+      "best_epoch": 84,
+      "parameters": 5147,
+      "RMSE_pp": 0.7191543315815612,
+      "checkpoint": "checkpoints/Haar without DCC/CS2_38_307.pt",
+      "checkpoint_sha256": "d1fe84d16462fbb99e82471f8dc2d34d4f632fdaf726cc11ab337d2a022825c3"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "TimeXer": {
+    "repository": "thuml/TimeXer",
+    "commit": "76011909357972bd55a27adba2e1be994d81b327",
+    "files": {
+      "README.md": "a0b0320da2d4ad8600d10cf38a9b8f86708004dd819d280f9cef997e8fd80498",
+      "models/TimeXer.py": "b334d7869544d0a5de7a35501d0342d7bd0be4ebda06ccc045855a42819728c0",
+      "layers/Embed.py": "17e7c3577324c41a0da427a199c955b782fde905aabb1f7cbc3c4e15ebd4ae35",
+      "layers/SelfAttention_Family.py": "6f6592aed0753e342fc04c01db70528c2eb191eeb067cd5fd4c8d348fddcb794",
+      "utils/masking.py": "5976ac3dc84915d0d294c1761573bc18434751f29ec421bcca5a9b280de46bae"
+    }
+  },
+  "TimeFilter": {
+    "repository": "TROUBADOUR000/TimeFilter",
+    "commit": "dffde87e4fff0fdeeebbacde03dc1e432e15b3a1",
+    "files": {
+      "README.md": "afc37f2f6e6ee669cd8ed0361e97af782395182215ba788a835cfc1adbf36ee7",
+      "models/TimeFilter.py": "25fbf20a1c5d5471695897156ea3a29d84307b9fa54669e1fe91358c6a2d429c",
+      "layers/Embed.py": "17e7c3577324c41a0da427a199c955b782fde905aabb1f7cbc3c4e15ebd4ae35",
+      "layers/StandardNorm.py": "3f690dc5fc0e395d4f1ffe6396717548d18bd04f4518258308bbe5f392703f5f",
+      "layers/TimeFilter_layers.py": "f48eb9af75362ce6219ce4dd7b096238218836a400629ed7604383ff6ab26635"
+    }
+  }
+}

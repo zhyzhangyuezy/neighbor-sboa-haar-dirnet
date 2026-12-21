@@ -1,0 +1,97 @@
+{
+  "data_sha256": "7374a2a63df61dd56d5f14d84728dfbf422a11a0c1728b248fba31b228460122",
+  "features": [
+    "HI1",
+    "HI2",
+    "HI3",
+    "HI4",
+    "HI5",
+    "HI6",
+    "HI7",
+    "HI8",
+    "HI9",
+    "HI10",
+    "historical SOH"
+  ],
+  "target": "Next observed absolute SOH, expressed as a ratio.",
+  "epochs": 120,
+  "patience": 24,
+  "augmentation": "Training only: scale the history and label SOH together by a factor uniformly drawn from [0.13, 1.0] for the selected fraction.",
+  "soh_normalization": "Per-cell min-max after scaling, with bounds derived from the training block and the full range of augmentation factors. The same unclipped transformation applies to history and targets in all splits. Validation and test use measured SOH and predictions are transformed back to capacity ratios for metrics.",
+  "population": 8,
+  "generations": 3,
+  "budget": 56,
+  "search_seed": 51473,
+  "train_seeds": [
+    17,
+    29,
+    43
+  ],
+  "device": "cpu",
+  "model": "BiLSTM",
+  "space": {
+    "lookback": [
+      2,
+      4,
+      6,
+      8,
+      12,
+      16
+    ],
+    "batch_size": [
+      32,
+      64,
+      128
+    ],
+    "augmentation_fraction": [
+      0.6,
+      0.85,
+      0.95
+    ],
+    "dropout": [
+      0.0,
+      0.08
+    ],
+    "lr": [
+      0.0005,
+      0.006
+    ],
+    "weight_decay": [
+      1e-06,
+      0.001
+    ],
+    "hidden": [
+      8,
+      16,
+      24
+    ],
+    "layers": [
+      1,
+      2
+    ]
+  },
+  "base": {
+    "lookback": 6,
+    "batch_size": 64,
+    "augmentation_fraction": 0.85,
+    "dropout": 0.02,
+    "lr": 0.002,
+    "weight_decay": 2e-05,
+    "hidden": 16,
+    "layers": 1,
+    "normalize_soh": true,
+    "alpha": null,
+    "method": "none"
+  },
+  "search_algorithm": "Neighbor-SBOA, identical hunting, escape and duplicate replacement code",
+  "selection": "Measured validation RMSE only. Base plus top three non-base at seed 17, refit with seeds 29 and 43. Select by mean RMSE, then retain the best checkpoint.",
+  "input_scaling": "Training-only HI min-max, no feature clipping, extra centering, scaling or masking",
+  "fit": "Shared MSE-only AdamW trainer, scheduler and early stopping",
+  "test_policy": "Only train/validation prefix passed to workers. All 36 selections sealed before testing.",
+  "refinement_fits": 8,
+  "main_seal_sha256": "01077d49e8ab6949fc3bf2aacf2f27146262519e183c33b6550c7fd78c48457a",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.5.4",
+  "source_sha256": "6688e40852d72462794021b8ffb408db8e60136d8b3556c0f2639a22567d8647",
+  "adapter_sha256": "a933ec37984a51421abaddc23b6e969398953515ffb6d99469bb496ac4b5388d"
+}

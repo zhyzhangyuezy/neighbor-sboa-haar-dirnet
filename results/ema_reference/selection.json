@@ -1,0 +1,143 @@
+{
+  "results": [
+    {
+      "battery": "CS2_35",
+      "distinct_fits": 56,
+      "refinement_fits": 8,
+      "selected": {
+        "config": {
+          "lookback": 6,
+          "width": 8,
+          "depth": 2,
+          "kan_hidden": 8,
+          "batch_size": 32,
+          "augmentation_fraction": 0.6,
+          "alpha": 0.7867043264779788,
+          "dropout": 0.08,
+          "lr": 0.003986108501752344,
+          "weight_decay": 6.483977304055967e-06,
+          "method": "ema",
+          "rank": 4,
+          "heads": 2,
+          "kernel": 3,
+          "ar_skip": false,
+          "normalize_soh": true
+        },
+        "seed": 17,
+        "path": "checkpoints/CS2_35/96b306ee09ee3345ce920546.pt",
+        "best_epoch": 34,
+        "epochs": 58,
+        "validation_rmse": 0.005563785644756904,
+        "fit_cpu_seconds": 7.9636442120000055,
+        "fit_wall_seconds": 8.00018121022731,
+        "sha256": "4b578ed94285c1643d7068655b98868ea5fffd24f7df182e4067def7a2615f9c",
+        "mean_validation_rmse": 0.005637253751685579
+      }
+    },
+    {
+      "battery": "CS2_36",
+      "distinct_fits": 56,
+      "refinement_fits": 8,
+      "selected": {
+        "config": {
+          "lookback": 4,
+          "width": 16,
+          "depth": 1,
+          "kan_hidden": 16,
+          "batch_size": 32,
+          "augmentation_fraction": 0.6,
+          "alpha": 0.95,
+          "dropout": 0.020945519392774,
+          "lr": 0.0029732607397224176,
+          "weight_decay": 1.266918519940816e-06,
+          "method": "ema",
+          "rank": 4,
+          "heads": 2,
+          "kernel": 3,
+          "ar_skip": false,
+          "normalize_soh": true
+        },
+        "seed": 17,
+        "path": "checkpoints/CS2_36/6bff0bf3478bd79e120e4cd3.pt",
+        "best_epoch": 42,
+        "epochs": 66,
+        "validation_rmse": 0.007504913892374803,
+        "fit_cpu_seconds": 8.772527708000005,
+        "fit_wall_seconds": 8.816288150846958,
+        "sha256": "ad8b4ce6fdff8057b210694e39644227091c62f39dcbbf3847aa6e1c5fe42089",
+        "mean_validation_rmse": 0.007662838014251654
+      }
+    },
+    {
+      "battery": "CS2_37",
+      "distinct_fits": 56,
+      "refinement_fits": 8,
+      "selected": {
+        "config": {
+          "lookback": 4,
+          "width": 24,
+          "depth": 2,
+          "kan_hidden": 4,
+          "batch_size": 64,
+          "augmentation_fraction": 0.6,
+          "alpha": 0.7301557241354609,
+          "dropout": 0.04519660100645732,
+          "lr": 0.0005768955372972226,
+          "weight_decay": 4.5459522974441886e-06,
+          "method": "ema",
+          "rank": 4,
+          "heads": 2,
+          "kernel": 3,
+          "ar_skip": false,
+          "normalize_soh": true
+        },
+        "seed": 17,
+        "path": "checkpoints/CS2_37/1f0c1e7d74b8554326eca770.pt",
+        "best_epoch": 109,
+        "epochs": 120,
+        "validation_rmse": 0.006756680971111528,
+        "fit_cpu_seconds": 12.689140295999998,
+        "fit_wall_seconds": 12.755149523261935,
+        "sha256": "d96c141d566172b4629636c2075c9af0f766d857232c9e6273f909da917fc235",
+        "mean_validation_rmse": 0.007017597003597648
+      }
+    },
+    {
+      "battery": "CS2_38",
+      "distinct_fits": 56,
+      "refinement_fits": 8,
+      "selected": {
+        "config": {
+          "lookback": 4,
+          "width": 24,
+          "depth": 1,
+          "kan_hidden": 4,
+          "batch_size": 32,
+          "augmentation_fraction": 0.6,
+          "alpha": 0.1888168661160784,
+          "dropout": 0.0,
+          "lr": 0.00211618066807936,
+          "weight_decay": 0.001,
+          "method": "ema",
+          "rank": 4,
+          "heads": 2,
+          "kernel": 3,
+          "ar_skip": false,
+          "normalize_soh": true
+        },
+        "seed": 29,
+        "path": "checkpoints/CS2_38/d709bbe628c4fac325ce1781.pt",
+        "best_epoch": 116,
+        "epochs": 120,
+        "validation_rmse": 0.005432161565376561,
+        "fit_cpu_seconds": 15.181387493000003,
+        "fit_wall_seconds": 15.245312860235572,
+        "sha256": "45be25f9cdc7cdd69fd4a2595c47818e1b170520ec901a8a8d45d393a0bcaed9",
+        "mean_validation_rmse": 0.005552509358105635
+      }
+    }
+  ],
+  "protocol_sha256": "0da638621afd8bfd88706f1f39ac4b81631c00e5af353218eeb1c78b2ad3dc21",
+  "test_used_for_selection": false,
+  "search_seconds": 150.14902787888423
+}

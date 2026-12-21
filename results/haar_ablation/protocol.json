@@ -1,0 +1,30 @@
+{
+  "model": "Neighbor-SBOA–Haar–DIR-Net",
+  "haar_level": 1,
+  "seeds": [
+    101,
+    211,
+    307
+  ],
+  "data_sha256": "7374a2a63df61dd56d5f14d84728dfbf422a11a0c1728b248fba31b228460122",
+  "prior_protocol_sha256": "3c23df72535700415917efa0bdae73943f1eee302a2cbd4fef45f84a58fcb935",
+  "source_sha256": "973a1a2289d0c2ba0c49f7629c0e01812c72af7985260621697d922045672218",
+  "variants": [
+    "full",
+    "no_wavelet",
+    "no_dcc",
+    "no_dtam",
+    "fixed_fusion",
+    "mlp_head",
+    "trend_only",
+    "detail_only",
+    "raw_dtam",
+    "raw_dcc",
+    "raw_fixed_kan",
+    "raw_afgm_mlp",
+    "raw_fixed_mlp"
+  ],
+  "epochs": 120,
+  "patience": 24,
+  "held_out_test": true
+}

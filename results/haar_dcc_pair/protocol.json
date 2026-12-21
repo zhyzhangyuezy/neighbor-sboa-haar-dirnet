@@ -1,0 +1,18 @@
+{
+  "source_sha256": "ac23fa81f8f2db0d7e6ebfffec02908aaeab221c7d76abeb250d31fbf5ccd34e",
+  "comparison_seal_sha256": "3d4b3c90da4cc2538185d229e8f636809b9444699321366e38e06337e1b4e93d",
+  "data_sha256": "7374a2a63df61dd56d5f14d84728dfbf422a11a0c1728b248fba31b228460122",
+  "control": "DCC + Haar 1",
+  "ablation": "Haar without DCC",
+  "haar_level": 1,
+  "seeds": [
+    101,
+    211,
+    307
+  ],
+  "epochs": 120,
+  "patience": 24,
+  "selection": "Reuse the selected Haar level and full-model settings. Retrain without DCC and select by validation RMSE.",
+  "ablation_method": "Remove detail projection and DCC. Feed a zero vector into the fluctuation input of the original gate.",
+  "test_policy": "Use the same historical test cycles as the full Haar model after checkpoint selection."
+}

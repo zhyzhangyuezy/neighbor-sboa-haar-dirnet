@@ -1,0 +1,1098 @@
+{
+  "protocol_sha256": "2dcc5318c44591c0716fd01ddcc4c27199d25fc5f459adb02fc9f1e51e4cb40a",
+  "checkpoints": [
+    {
+      "variant": "full",
+      "battery": "CS2_35",
+      "seed": 101,
+      "checkpoint": "checkpoints/full/CS2_35_101.pt",
+      "checkpoint_sha256": "03d5c1eb8b438d22da153eba33aa160a3b989bb31339e288c208f6264d3a45ca"
+    },
+    {
+      "variant": "full",
+      "battery": "CS2_35",
+      "seed": 211,
+      "checkpoint": "checkpoints/full/CS2_35_211.pt",
+      "checkpoint_sha256": "be981a2f5b023053ab06c728edeb15472dba9a2316e1c704ce9901ddf4bd7fed"
+    },
+    {
+      "variant": "full",
+      "battery": "CS2_35",
+      "seed": 307,
+      "checkpoint": "checkpoints/full/CS2_35_307.pt",
+      "checkpoint_sha256": "3cad0a0d924d1adc8f5fd2e8080b90b8aca3b02d501577af0e959a5a2fa2a333"
+    },
+    {
+      "variant": "full",
+      "battery": "CS2_36",
+      "seed": 101,
+      "checkpoint": "checkpoints/full/CS2_36_101.pt",
+      "checkpoint_sha256": "fd49abc9682d3cb907ad6531019e0da9c088403e6d22bfa9d663d08a6bd52113"
+    },
+    {
+      "variant": "full",
+      "battery": "CS2_36",
+      "seed": 211,
+      "checkpoint": "checkpoints/full/CS2_36_211.pt",
+      "checkpoint_sha256": "d8a4f1c3a86c3bb48b56e0579d9f2889cf2c8a3bd39fffc4b0459a875c0a39be"
+    },
+    {
+      "variant": "full",
+      "battery": "CS2_36",
+      "seed": 307,
+      "checkpoint": "checkpoints/full/CS2_36_307.pt",
+      "checkpoint_sha256": "5337070357e1c6bd9af68774b4bca983e95d53930261ffc6a48659b8da057c65"
+    },
+    {
+      "variant": "full",
+      "battery": "CS2_37",
+      "seed": 101,
+      "checkpoint": "checkpoints/full/CS2_37_101.pt",
+      "checkpoint_sha256": "70939077a5d1d88c974aecc16a4b57d9bc96995d6c3cf4c65f60c8e06c91cd22"
+    },
+    {
+      "variant": "full",
+      "battery": "CS2_37",
+      "seed": 211,
+      "checkpoint": "checkpoints/full/CS2_37_211.pt",
+      "checkpoint_sha256": "bad477a1b92071696c30f13a278a01f084cf2a6b2632d039f8c1ea39721a4a83"
+    },
+    {
+      "variant": "full",
+      "battery": "CS2_37",
+      "seed": 307,
+      "checkpoint": "checkpoints/full/CS2_37_307.pt",
+      "checkpoint_sha256": "8b5871a5675346d2c0481ea51e702ef8733ab52d1d0a29b68170b29bd84fd2c1"
+    },
+    {
+      "variant": "full",
+      "battery": "CS2_38",
+      "seed": 101,
+      "checkpoint": "checkpoints/full/CS2_38_101.pt",
+      "checkpoint_sha256": "f6314ad72550e98002df23cbd5a315e582945911920c33939964e9e39d92b26d"
+    },
+    {
+      "variant": "full",
+      "battery": "CS2_38",
+      "seed": 211,
+      "checkpoint": "checkpoints/full/CS2_38_211.pt",
+      "checkpoint_sha256": "03d93b89c39194f81524030cc3f1f4f6b82386c6fb2fbd61f7d91c4d8c956946"
+    },
+    {
+      "variant": "full",
+      "battery": "CS2_38",
+      "seed": 307,
+      "checkpoint": "checkpoints/full/CS2_38_307.pt",
+      "checkpoint_sha256": "74057483e570d254b7f4cff6c8ab860754fe3c3ce0a2a45246fa8c93aeea3291"
+    },
+    {
+      "variant": "no_dcc",
+      "battery": "CS2_35",
+      "seed": 101,
+      "checkpoint": "checkpoints/no_dcc/CS2_35_101.pt",
+      "checkpoint_sha256": "7fd9e118a569f7e62802bce5d228639d6fec61990eaad14142d2e0c235d5a5a6"
+    },
+    {
+      "variant": "no_dcc",
+      "battery": "CS2_35",
+      "seed": 211,
+      "checkpoint": "checkpoints/no_dcc/CS2_35_211.pt",
+      "checkpoint_sha256": "9e1ecb24e67273a66707a46ba944e5bb325a1adc8b28e6f0d1507b24fad3bd4e"
+    },
+    {
+      "variant": "no_dcc",
+      "battery": "CS2_35",
+      "seed": 307,
+      "checkpoint": "checkpoints/no_dcc/CS2_35_307.pt",
+      "checkpoint_sha256": "42719e7e29d832a4b55c571af97d85067d833a43dbe232903cd354b677c3fac6"
+    },
+    {
+      "variant": "no_dcc",
+      "battery": "CS2_36",
+      "seed": 101,
+      "checkpoint": "checkpoints/no_dcc/CS2_36_101.pt",
+      "checkpoint_sha256": "7c1013f392ca3196b216bcf964e9b35276e5455ff4fee4ad98d124aadb11f2f0"
+    },
+    {
+      "variant": "no_dcc",
+      "battery": "CS2_36",
+      "seed": 211,
+      "checkpoint": "checkpoints/no_dcc/CS2_36_211.pt",
+      "checkpoint_sha256": "2a5e4b7429f32c4f9a8798f9235a15daa381f0a8b261a1fe70a4a83718fe4540"
+    },
+    {
+      "variant": "no_dcc",
+      "battery": "CS2_36",
+      "seed": 307,
+      "checkpoint": "checkpoints/no_dcc/CS2_36_307.pt",
+      "checkpoint_sha256": "a9fb97c121b8dc3bf5989572c1edd4c125861405a63940569af888f8de4d3ce6"
+    },
+    {
+      "variant": "no_dcc",
+      "battery": "CS2_37",
+      "seed": 101,
+      "checkpoint": "checkpoints/no_dcc/CS2_37_101.pt",
+      "checkpoint_sha256": "4df21a5474e9e67c3d8149482385d182d77abe54c180e42cdf95c73a05efa98b"
+    },
+    {
+      "variant": "no_dcc",
+      "battery": "CS2_37",
+      "seed": 211,
+      "checkpoint": "checkpoints/no_dcc/CS2_37_211.pt",
+      "checkpoint_sha256": "2d6ff18dc5e7a33e4209575575595382254eed19a287b7fa2b1dd969d86faf53"
+    },
+    {
+      "variant": "no_dcc",
+      "battery": "CS2_37",
+      "seed": 307,
+      "checkpoint": "checkpoints/no_dcc/CS2_37_307.pt",
+      "checkpoint_sha256": "1e058951a88ff53e8d2ef2e49b0422fa067e438e1f4fa81251e7e79d926fcde5"
+    },
+    {
+      "variant": "no_dcc",
+      "battery": "CS2_38",
+      "seed": 101,
+      "checkpoint": "checkpoints/no_dcc/CS2_38_101.pt",
+      "checkpoint_sha256": "743894c38406a8e4927fb718a0920953a4a86c50f0a456cd57f6731af5b134fd"
+    },
+    {
+      "variant": "no_dcc",
+      "battery": "CS2_38",
+      "seed": 211,
+      "checkpoint": "checkpoints/no_dcc/CS2_38_211.pt",
+      "checkpoint_sha256": "030d1e4688a1d7972b9db7c1cb467de6482dafe7c3d95715ed78cb9701140c68"
+    },
+    {
+      "variant": "no_dcc",
+      "battery": "CS2_38",
+      "seed": 307,
+      "checkpoint": "checkpoints/no_dcc/CS2_38_307.pt",
+      "checkpoint_sha256": "d1fe84d16462fbb99e82471f8dc2d34d4f632fdaf726cc11ab337d2a022825c3"
+    },
+    {
+      "variant": "no_wavelet",
+      "battery": "CS2_35",
+      "seed": 101,
+      "checkpoint": "checkpoints/no_wavelet/CS2_35_101.pt",
+      "checkpoint_sha256": "8a92eb81ea5fd31e1cbcfb970037539a99d49448d5474de8cc36407ee2c5af72"
+    },
+    {
+      "variant": "no_wavelet",
+      "battery": "CS2_35",
+      "seed": 211,
+      "checkpoint": "checkpoints/no_wavelet/CS2_35_211.pt",
+      "checkpoint_sha256": "6f060277eb6d9f11cd5d73fc14d1710ee15debfaa4ab58b275b90592aab2445b"
+    },
+    {
+      "variant": "no_wavelet",
+      "battery": "CS2_35",
+      "seed": 307,
+      "checkpoint": "checkpoints/no_wavelet/CS2_35_307.pt",
+      "checkpoint_sha256": "9fbcd78bc553eecc2d5c4eae8e7707c051f546ec7aefcfe5f3277c1c04bf1f16"
+    },
+    {
+      "variant": "no_wavelet",
+      "battery": "CS2_36",
+      "seed": 101,
+      "checkpoint": "checkpoints/no_wavelet/CS2_36_101.pt",
+      "checkpoint_sha256": "a57a5032f8cc6de5dbe7d39d67a5753759ed748ed1318608a65fc1518382289f"
+    },
+    {
+      "variant": "no_wavelet",
+      "battery": "CS2_36",
+      "seed": 211,
+      "checkpoint": "checkpoints/no_wavelet/CS2_36_211.pt",
+      "checkpoint_sha256": "23d1e0979815074a9d85e49efe0a9265110a96329d69d83adf67c8bd64b17064"
+    },
+    {
+      "variant": "no_wavelet",
+      "battery": "CS2_36",
+      "seed": 307,
+      "checkpoint": "checkpoints/no_wavelet/CS2_36_307.pt",
+      "checkpoint_sha256": "2c36f51625ca5b3d404da7b5cfd139da998ea0b4526f23200ce72df46c447cbd"
+    },
+    {
+      "variant": "no_wavelet",
+      "battery": "CS2_37",
+      "seed": 101,
+      "checkpoint": "checkpoints/no_wavelet/CS2_37_101.pt",
+      "checkpoint_sha256": "5ee7231338a1884838cd1eb5efbad6b6087803d2d48c2e0cbff045d0ad04627d"
+    },
+    {
+      "variant": "no_wavelet",
+      "battery": "CS2_37",
+      "seed": 211,
+      "checkpoint": "checkpoints/no_wavelet/CS2_37_211.pt",
+      "checkpoint_sha256": "440bbabcc7e5f919ec0ebc7054971b4488bed5fac8fd38072e842451c93fd02f"
+    },
+    {
+      "variant": "no_wavelet",
+      "battery": "CS2_37",
+      "seed": 307,
+      "checkpoint": "checkpoints/no_wavelet/CS2_37_307.pt",
+      "checkpoint_sha256": "d0985f8e3ef4fb09b78c7233dde6188db7e00273b94a94424cbde571725b2321"
+    },
+    {
+      "variant": "no_wavelet",
+      "battery": "CS2_38",
+      "seed": 101,
+      "checkpoint": "checkpoints/no_wavelet/CS2_38_101.pt",
+      "checkpoint_sha256": "b8347ff12d51b93eb28a6e1a81defe0cc95482da5541744b245dd4ba9ed7ce24"
+    },
+    {
+      "variant": "no_wavelet",
+      "battery": "CS2_38",
+      "seed": 211,
+      "checkpoint": "checkpoints/no_wavelet/CS2_38_211.pt",
+      "checkpoint_sha256": "2459ba9acd2bbd8353042d72a7c44d6a0205cdc970b5d5c8bee8f1445992f9fa"
+    },
+    {
+      "variant": "no_wavelet",
+      "battery": "CS2_38",
+      "seed": 307,
+      "checkpoint": "checkpoints/no_wavelet/CS2_38_307.pt",
+      "checkpoint_sha256": "bc60e04084130ec5e798f31e047c69e3d990012916eb03d1d024e0c6d484cc01"
+    },
+    {
+      "variant": "no_dtam",
+      "battery": "CS2_35",
+      "seed": 101,
+      "checkpoint": "checkpoints/no_dtam/CS2_35_101.pt",
+      "checkpoint_sha256": "7ff30c665d1f2515e273feaa3ed10829fb3f128031155d214c7fe5a3b65cc969"
+    },
+    {
+      "variant": "no_dtam",
+      "battery": "CS2_35",
+      "seed": 211,
+      "checkpoint": "checkpoints/no_dtam/CS2_35_211.pt",
+      "checkpoint_sha256": "8d52fbcc3ea10a85705b2e3fa0bc67b23f0bdb889bce6016835547097d96a66e"
+    },
+    {
+      "variant": "no_dtam",
+      "battery": "CS2_35",
+      "seed": 307,
+      "checkpoint": "checkpoints/no_dtam/CS2_35_307.pt",
+      "checkpoint_sha256": "e2ba53ba28ea5d655ae5dc927f719db6311c05827eb3ea6a2ba203b8fbd7662f"
+    },
+    {
+      "variant": "no_dtam",
+      "battery": "CS2_36",
+      "seed": 101,
+      "checkpoint": "checkpoints/no_dtam/CS2_36_101.pt",
+      "checkpoint_sha256": "4a3f48203a131e532aeeb72a26f6d0b445f2471dc5cafb5862a5e0bc131255b7"
+    },
+    {
+      "variant": "no_dtam",
+      "battery": "CS2_36",
+      "seed": 211,
+      "checkpoint": "checkpoints/no_dtam/CS2_36_211.pt",
+      "checkpoint_sha256": "7cd39f32ad37ea9496e19931b077304b0fdd33a2d9fe12ee711e0db5ce28a703"
+    },
+    {
+      "variant": "no_dtam",
+      "battery": "CS2_36",
+      "seed": 307,
+      "checkpoint": "checkpoints/no_dtam/CS2_36_307.pt",
+      "checkpoint_sha256": "6b5ef756c19b89f93a2545870a9d9f1c2a033e7832204401ad658def083aad29"
+    },
+    {
+      "variant": "no_dtam",
+      "battery": "CS2_37",
+      "seed": 101,
+      "checkpoint": "checkpoints/no_dtam/CS2_37_101.pt",
+      "checkpoint_sha256": "0b4a7971bdbec2dcda05e456dc1b191f01ae321308065aedbc4dc74bb7a8af6b"
+    },
+    {
+      "variant": "no_dtam",
+      "battery": "CS2_37",
+      "seed": 211,
+      "checkpoint": "checkpoints/no_dtam/CS2_37_211.pt",
+      "checkpoint_sha256": "c30f5a29259919778c5f9566c15958a7465ea1ec83f7207d36b8f5ecda30fb5c"
+    },
+    {
+      "variant": "no_dtam",
+      "battery": "CS2_37",
+      "seed": 307,
+      "checkpoint": "checkpoints/no_dtam/CS2_37_307.pt",
+      "checkpoint_sha256": "c4a05dbefb661bea3a83bab7651e121352769f1e5a31d67ad836b4ff34de9a71"
+    },
+    {
+      "variant": "no_dtam",
+      "battery": "CS2_38",
+      "seed": 101,
+      "checkpoint": "checkpoints/no_dtam/CS2_38_101.pt",
+      "checkpoint_sha256": "233e86dfc7b4d17fc9b377c7eaa1eeacb341b5afcf8d0db210c569d3b24b5e7d"
+    },
+    {
+      "variant": "no_dtam",
+      "battery": "CS2_38",
+      "seed": 211,
+      "checkpoint": "checkpoints/no_dtam/CS2_38_211.pt",
+      "checkpoint_sha256": "2e79602a4a786ca6c29044d5ab3a5bb8decd771b7423d9077fad6e620b72c300"
+    },
+    {
+      "variant": "no_dtam",
+      "battery": "CS2_38",
+      "seed": 307,
+      "checkpoint": "checkpoints/no_dtam/CS2_38_307.pt",
+      "checkpoint_sha256": "8ed10fa45f2dca3d364cdeaaf41a86d62bf45e0284964c57456e819b7ad76065"
+    },
+    {
+      "variant": "fixed_fusion",
+      "battery": "CS2_35",
+      "seed": 101,
+      "checkpoint": "checkpoints/fixed_fusion/CS2_35_101.pt",
+      "checkpoint_sha256": "ffa858c9f941bdb7b8f1edfebeb472f4dac281e3f998cb9091985d0ddafdbfd1"
+    },
+    {
+      "variant": "fixed_fusion",
+      "battery": "CS2_35",
+      "seed": 211,
+      "checkpoint": "checkpoints/fixed_fusion/CS2_35_211.pt",
+      "checkpoint_sha256": "7e63ab6839c48244f9166e49f0632d9d3df80e9348f4f10ce6d3e177297b8dbb"
+    },
+    {
+      "variant": "fixed_fusion",
+      "battery": "CS2_35",
+      "seed": 307,
+      "checkpoint": "checkpoints/fixed_fusion/CS2_35_307.pt",
+      "checkpoint_sha256": "54761d47df66b590cd2ee254091886ad349e6529282ec25e4125551c2e1b07b9"
+    },
+    {
+      "variant": "fixed_fusion",
+      "battery": "CS2_36",
+      "seed": 101,
+      "checkpoint": "checkpoints/fixed_fusion/CS2_36_101.pt",
+      "checkpoint_sha256": "430b1e8ba28cd253c3f285785ab8428d285f90df7f82071dd46cc4f0524172f0"
+    },
+    {
+      "variant": "fixed_fusion",
+      "battery": "CS2_36",
+      "seed": 211,
+      "checkpoint": "checkpoints/fixed_fusion/CS2_36_211.pt",
+      "checkpoint_sha256": "86f179a5a67f7146fd7f24881c6c8250f4bd8488e18fa8279692fd0e52d0f34a"
+    },
+    {
+      "variant": "fixed_fusion",
+      "battery": "CS2_36",
+      "seed": 307,
+      "checkpoint": "checkpoints/fixed_fusion/CS2_36_307.pt",
+      "checkpoint_sha256": "aacf415a26246898fcb96960addda4a1fca3cafb2606c98ec3d0a07afdd73dd8"
+    },
+    {
+      "variant": "fixed_fusion",
+      "battery": "CS2_37",
+      "seed": 101,
+      "checkpoint": "checkpoints/fixed_fusion/CS2_37_101.pt",
+      "checkpoint_sha256": "660d7eadd2524615a805d6196718e6918a4cc9d541ab57fd4c90369599191d69"
+    },
+    {
+      "variant": "fixed_fusion",
+      "battery": "CS2_37",
+      "seed": 211,
+      "checkpoint": "checkpoints/fixed_fusion/CS2_37_211.pt",
+      "checkpoint_sha256": "2006284859f875c04e6a63558c229def5e326e095f4163e1d08404d102fa1d3a"
+    },
+    {
+      "variant": "fixed_fusion",
+      "battery": "CS2_37",
+      "seed": 307,
+      "checkpoint": "checkpoints/fixed_fusion/CS2_37_307.pt",
+      "checkpoint_sha256": "ffc272a14adb791019949c35e63638c784408409ea695b6d8744be2355411b79"
+    },
+    {
+      "variant": "fixed_fusion",
+      "battery": "CS2_38",
+      "seed": 101,
+      "checkpoint": "checkpoints/fixed_fusion/CS2_38_101.pt",
+      "checkpoint_sha256": "70e48ae9245835d4d90c01d1dc932d6d60b2d70925bdf389d99b4a825f35561f"
+    },
+    {
+      "variant": "fixed_fusion",
+      "battery": "CS2_38",
+      "seed": 211,
+      "checkpoint": "checkpoints/fixed_fusion/CS2_38_211.pt",
+      "checkpoint_sha256": "71305dad76cf2e20dc481e04a981136085cf85a3b7b17e0edd430bbf595a4d94"
+    },
+    {
+      "variant": "fixed_fusion",
+      "battery": "CS2_38",
+      "seed": 307,
+      "checkpoint": "checkpoints/fixed_fusion/CS2_38_307.pt",
+      "checkpoint_sha256": "2edf72414bafb0b31751d3f8ff550eae60076cc0c1f01c32436f71599a78e0d8"
+    },
+    {
+      "variant": "mlp_head",
+      "battery": "CS2_35",
+      "seed": 101,
+      "checkpoint": "checkpoints/mlp_head/CS2_35_101.pt",
+      "checkpoint_sha256": "aff4d5b16fad8344b62f7bb8c894938325b34ef5dc518f91f63e35be0835bb89"
+    },
+    {
+      "variant": "mlp_head",
+      "battery": "CS2_35",
+      "seed": 211,
+      "checkpoint": "checkpoints/mlp_head/CS2_35_211.pt",
+      "checkpoint_sha256": "ab02ce3dc72e14808c963e68ad67289204b8fa74cb5051f9fa4e245c783f8388"
+    },
+    {
+      "variant": "mlp_head",
+      "battery": "CS2_35",
+      "seed": 307,
+      "checkpoint": "checkpoints/mlp_head/CS2_35_307.pt",
+      "checkpoint_sha256": "6ff6db46c2b3897faf41ca04586e91ce8b0ba6be7eaaf2a3155ae71d814429c5"
+    },
+    {
+      "variant": "mlp_head",
+      "battery": "CS2_36",
+      "seed": 101,
+      "checkpoint": "checkpoints/mlp_head/CS2_36_101.pt",
+      "checkpoint_sha256": "5681f718325df33f976becf0a3363710c988109967d665b428e312b825cdeebc"
+    },
+    {
+      "variant": "mlp_head",
+      "battery": "CS2_36",
+      "seed": 211,
+      "checkpoint": "checkpoints/mlp_head/CS2_36_211.pt",
+      "checkpoint_sha256": "3d757ad17ba591cde39fd3e74456012ca6b7dbca56509395a7f46fec5c6c5942"
+    },
+    {
+      "variant": "mlp_head",
+      "battery": "CS2_36",
+      "seed": 307,
+      "checkpoint": "checkpoints/mlp_head/CS2_36_307.pt",
+      "checkpoint_sha256": "5f01c887ec2454c9b51be1390653e5536560caad93fe5d290c6506343579c067"
+    },
+    {
+      "variant": "mlp_head",
+      "battery": "CS2_37",
+      "seed": 101,
+      "checkpoint": "checkpoints/mlp_head/CS2_37_101.pt",
+      "checkpoint_sha256": "225ef85327201fa2777d27071cd9b49ee7bde6d8a1f473802c2e61f3ea178073"
+    },
+    {
+      "variant": "mlp_head",
+      "battery": "CS2_37",
+      "seed": 211,
+      "checkpoint": "checkpoints/mlp_head/CS2_37_211.pt",
+      "checkpoint_sha256": "5572f1bb5e5b2352cbfc0ca681398df90319bc3112abfbb84e35adec83b6c17a"
+    },
+    {
+      "variant": "mlp_head",
+      "battery": "CS2_37",
+      "seed": 307,
+      "checkpoint": "checkpoints/mlp_head/CS2_37_307.pt",
+      "checkpoint_sha256": "df81bb9601ddf5590807d03eeaf830693de620b47038bf029166da4537264700"
+    },
+    {
+      "variant": "mlp_head",
+      "battery": "CS2_38",
+      "seed": 101,
+      "checkpoint": "checkpoints/mlp_head/CS2_38_101.pt",
+      "checkpoint_sha256": "a8aab1874dd3236dbc238b1bf1e355ba954c5527a7db4b0a8724e5a5af1b6e8b"
+    },
+    {
+      "variant": "mlp_head",
+      "battery": "CS2_38",
+      "seed": 211,
+      "checkpoint": "checkpoints/mlp_head/CS2_38_211.pt",
+      "checkpoint_sha256": "0ae88194ea6dd2613f72de4eb73dcf9fbf647572ec2e34a73b2a15ddf809d747"
+    },
+    {
+      "variant": "mlp_head",
+      "battery": "CS2_38",
+      "seed": 307,
+      "checkpoint": "checkpoints/mlp_head/CS2_38_307.pt",
+      "checkpoint_sha256": "f3dbfde39ae925ae056fc3f417733a9e40fc877f276915e9a0ed0a7cae87a050"
+    },
+    {
+      "variant": "trend_only",
+      "battery": "CS2_35",
+      "seed": 101,
+      "checkpoint": "checkpoints/trend_only/CS2_35_101.pt",
+      "checkpoint_sha256": "7b444a7652e3178432d64f6330cdb5d5bc26ec72dfbe4c1e66a978be159eda0d"
+    },
+    {
+      "variant": "trend_only",
+      "battery": "CS2_35",
+      "seed": 211,
+      "checkpoint": "checkpoints/trend_only/CS2_35_211.pt",
+      "checkpoint_sha256": "a85f04e3f00fd123c35381b5d14aa18080db60c1961e39c61c3209e42ece515f"
+    },
+    {
+      "variant": "trend_only",
+      "battery": "CS2_35",
+      "seed": 307,
+      "checkpoint": "checkpoints/trend_only/CS2_35_307.pt",
+      "checkpoint_sha256": "b8e67d19df3c89c86614feea50d317f5fc811c80908e1eb9cdf0664e3719dc42"
+    },
+    {
+      "variant": "trend_only",
+      "battery": "CS2_36",
+      "seed": 101,
+      "checkpoint": "checkpoints/trend_only/CS2_36_101.pt",
+      "checkpoint_sha256": "a4304ff3d2486fa731fb533ffd0d236bb9a51fb780798d2aafb3a4bd6ddea5a7"
+    },
+    {
+      "variant": "trend_only",
+      "battery": "CS2_36",
+      "seed": 211,
+      "checkpoint": "checkpoints/trend_only/CS2_36_211.pt",
+      "checkpoint_sha256": "10b3a9b436e98fb705a37507b2cde1f5a4ff17b085a5f4b64a79f6da74e61b45"
+    },
+    {
+      "variant": "trend_only",
+      "battery": "CS2_36",
+      "seed": 307,
+      "checkpoint": "checkpoints/trend_only/CS2_36_307.pt",
+      "checkpoint_sha256": "ab45a7420304a9a9c7bb09ba33401966e260866fe71313ffab6bc009e551a00d"
+    },
+    {
+      "variant": "trend_only",
+      "battery": "CS2_37",
+      "seed": 101,
+      "checkpoint": "checkpoints/trend_only/CS2_37_101.pt",
+      "checkpoint_sha256": "7c660d7cf08a4e2642cbbe82f5ee5303344d66f5264ed54b768d8aa632a2a6ae"
+    },
+    {
+      "variant": "trend_only",
+      "battery": "CS2_37",
+      "seed": 211,
+      "checkpoint": "checkpoints/trend_only/CS2_37_211.pt",
+      "checkpoint_sha256": "b82109f50d712f752ac15ca2cfc9d749439a29a5dfc84f14d3cbac4c00419f2a"
+    },
+    {
+      "variant": "trend_only",
+      "battery": "CS2_37",
+      "seed": 307,
+      "checkpoint": "checkpoints/trend_only/CS2_37_307.pt",
+      "checkpoint_sha256": "0482bb5fc0016d7aece3663a515de39bd58933b5620c33b69741c9b483366ff6"
+    },
+    {
+      "variant": "trend_only",
+      "battery": "CS2_38",
+      "seed": 101,
+      "checkpoint": "checkpoints/trend_only/CS2_38_101.pt",
+      "checkpoint_sha256": "915747df42db1c1ac42e542fab3f0b515f9f9426b7eefc0c6a1d6f6d7b3e2cc3"
+    },
+    {
+      "variant": "trend_only",
+      "battery": "CS2_38",
+      "seed": 211,
+      "checkpoint": "checkpoints/trend_only/CS2_38_211.pt",
+      "checkpoint_sha256": "eed146c43d68940080b719df9bdd98fed5524cb2940a7da3f3fa149f00037f4e"
+    },
+    {
+      "variant": "trend_only",
+      "battery": "CS2_38",
+      "seed": 307,
+      "checkpoint": "checkpoints/trend_only/CS2_38_307.pt",
+      "checkpoint_sha256": "a82483f6d4ca135371da9b9e845237a6a4b0d15c45cf915921f5bb4c5209977b"
+    },
+    {
+      "variant": "detail_only",
+      "battery": "CS2_35",
+      "seed": 101,
+      "checkpoint": "checkpoints/detail_only/CS2_35_101.pt",
+      "checkpoint_sha256": "46b914ef22dd1be6803c89ed99f619987adc740e485ca7a14d888e6d0a7fb80c"
+    },
+    {
+      "variant": "detail_only",
+      "battery": "CS2_35",
+      "seed": 211,
+      "checkpoint": "checkpoints/detail_only/CS2_35_211.pt",
+      "checkpoint_sha256": "14180d94ea3cea7885efbe58294ddfa90b8db6133f26c675e155fb62a904e904"
+    },
+    {
+      "variant": "detail_only",
+      "battery": "CS2_35",
+      "seed": 307,
+      "checkpoint": "checkpoints/detail_only/CS2_35_307.pt",
+      "checkpoint_sha256": "6f42c072c0a1dde7122dafd38b51bb218ea9f3cc7b54e97937456d5006d95abb"
+    },
+    {
+      "variant": "detail_only",
+      "battery": "CS2_36",
+      "seed": 101,
+      "checkpoint": "checkpoints/detail_only/CS2_36_101.pt",
+      "checkpoint_sha256": "0633f3ace3420893d8467cdb9048dd85a84b569ddeb30ee54b789e00804813dd"
+    },
+    {
+      "variant": "detail_only",
+      "battery": "CS2_36",
+      "seed": 211,
+      "checkpoint": "checkpoints/detail_only/CS2_36_211.pt",
+      "checkpoint_sha256": "6e484ced9b954f4e1a33f6516ae3fb7318609513d1fb74c7cfe767de6612994d"
+    },
+    {
+      "variant": "detail_only",
+      "battery": "CS2_36",
+      "seed": 307,
+      "checkpoint": "checkpoints/detail_only/CS2_36_307.pt",
+      "checkpoint_sha256": "4d76d01abc86036d23796e38efc8fadcc9b6f72e63d55fb070547fd82583c3b6"
+    },
+    {
+      "variant": "detail_only",
+      "battery": "CS2_37",
+      "seed": 101,
+      "checkpoint": "checkpoints/detail_only/CS2_37_101.pt",
+      "checkpoint_sha256": "d5b6ad240b3a8517419aefb4a637564f08ea479b0d8979b3c3095d0859dd0ada"
+    },
+    {
+      "variant": "detail_only",
+      "battery": "CS2_37",
+      "seed": 211,
+      "checkpoint": "checkpoints/detail_only/CS2_37_211.pt",
+      "checkpoint_sha256": "c9bb7eebcb128c0e55a24c10e1197bbc07c190c358951c12acdd4249e9a05608"
+    },
+    {
+      "variant": "detail_only",
+      "battery": "CS2_37",
+      "seed": 307,
+      "checkpoint": "checkpoints/detail_only/CS2_37_307.pt",
+      "checkpoint_sha256": "4022bd3cc0efa428cd86bb5a8abd7a11910404358b62817e530c0e89e6a6d195"
+    },
+    {
+      "variant": "detail_only",
+      "battery": "CS2_38",
+      "seed": 101,
+      "checkpoint": "checkpoints/detail_only/CS2_38_101.pt",
+      "checkpoint_sha256": "cf8b7595a14fdd4af322dcd0952619bf0b45428156d13ff0220e0dc29624f289"
+    },
+    {
+      "variant": "detail_only",
+      "battery": "CS2_38",
+      "seed": 211,
+      "checkpoint": "checkpoints/detail_only/CS2_38_211.pt",
+      "checkpoint_sha256": "2aa56ab8afdb3de5d6b43cd644cdbfef0acb97a69a8e3946a0d493902b4bffbe"
+    },
+    {
+      "variant": "detail_only",
+      "battery": "CS2_38",
+      "seed": 307,
+      "checkpoint": "checkpoints/detail_only/CS2_38_307.pt",
+      "checkpoint_sha256": "f29ebb46119d0eb51aacfd29de11d0042035f828bc4d55da479d69aaa4fc23d6"
+    },
+    {
+      "variant": "raw_dtam",
+      "battery": "CS2_35",
+      "seed": 101,
+      "checkpoint": "checkpoints/raw_dtam/CS2_35_101.pt",
+      "checkpoint_sha256": "75eb49d46d4e3b34c07028c0601963f72450b2a0dcdc23e70ffb6b7739ca5cd5"
+    },
+    {
+      "variant": "raw_dtam",
+      "battery": "CS2_35",
+      "seed": 211,
+      "checkpoint": "checkpoints/raw_dtam/CS2_35_211.pt",
+      "checkpoint_sha256": "5ebd2cb4e4eac635a773f82c3637ae66001c83191b0608eaf389b1fb6e6f11ea"
+    },
+    {
+      "variant": "raw_dtam",
+      "battery": "CS2_35",
+      "seed": 307,
+      "checkpoint": "checkpoints/raw_dtam/CS2_35_307.pt",
+      "checkpoint_sha256": "29a8a66c31041ba8d6a3ace5264085c972db28c33ba3e62d3840d6699fb9a02b"
+    },
+    {
+      "variant": "raw_dtam",
+      "battery": "CS2_36",
+      "seed": 101,
+      "checkpoint": "checkpoints/raw_dtam/CS2_36_101.pt",
+      "checkpoint_sha256": "d55385ba94c53d360c389903e53edc669d25ef3a407bbf93611025fa68c98cdb"
+    },
+    {
+      "variant": "raw_dtam",
+      "battery": "CS2_36",
+      "seed": 211,
+      "checkpoint": "checkpoints/raw_dtam/CS2_36_211.pt",
+      "checkpoint_sha256": "abeb05440d7db90c83bb72a1707df438a967b2cde8c4337c15c6afcbfaed380b"
+    },
+    {
+      "variant": "raw_dtam",
+      "battery": "CS2_36",
+      "seed": 307,
+      "checkpoint": "checkpoints/raw_dtam/CS2_36_307.pt",
+      "checkpoint_sha256": "692c3d44563211a5e1cf9218ce8e1cc7574abc5a9ae00fca884be7f6be127a9a"
+    },
+    {
+      "variant": "raw_dtam",
+      "battery": "CS2_37",
+      "seed": 101,
+      "checkpoint": "checkpoints/raw_dtam/CS2_37_101.pt",
+      "checkpoint_sha256": "d1667f3119635585a6c216ef72622df7bc803e895fd3c055c415c8f9b65d6ec1"
+    },
+    {
+      "variant": "raw_dtam",
+      "battery": "CS2_37",
+      "seed": 211,
+      "checkpoint": "checkpoints/raw_dtam/CS2_37_211.pt",
+      "checkpoint_sha256": "782dd0b0b1c0be0d743016ab79ef18f63eed85069ebf6e5a5b05795e288e59c0"
+    },
+    {
+      "variant": "raw_dtam",
+      "battery": "CS2_37",
+      "seed": 307,
+      "checkpoint": "checkpoints/raw_dtam/CS2_37_307.pt",
+      "checkpoint_sha256": "dbb719dc853427e8a2ca8d1fd4b05a4ce883711f0b7c692bfe0c3bca52579ed4"
+    },
+    {
+      "variant": "raw_dtam",
+      "battery": "CS2_38",
+      "seed": 101,
+      "checkpoint": "checkpoints/raw_dtam/CS2_38_101.pt",
+      "checkpoint_sha256": "8ca76cff6a86dbe1dcf49f600f3bd5f1df072d54ea97734fb6f76c06d85bfee1"
+    },
+    {
+      "variant": "raw_dtam",
+      "battery": "CS2_38",
+      "seed": 211,
+      "checkpoint": "checkpoints/raw_dtam/CS2_38_211.pt",
+      "checkpoint_sha256": "e28744e52f9e840e1cedd9ebb39620ec3c0ad3443798936039d99421d677c1de"
+    },
+    {
+      "variant": "raw_dtam",
+      "battery": "CS2_38",
+      "seed": 307,
+      "checkpoint": "checkpoints/raw_dtam/CS2_38_307.pt",
+      "checkpoint_sha256": "2f8b6d060d2d9c4182d831d7b6f113d44d27f25f78f63410db173f45012db704"
+    },
+    {
+      "variant": "raw_dcc",
+      "battery": "CS2_35",
+      "seed": 101,
+      "checkpoint": "checkpoints/raw_dcc/CS2_35_101.pt",
+      "checkpoint_sha256": "edb2ab6831454c97f026f42ecd69e4d2603eb42d3d86948e6d63d152d7b2e129"
+    },
+    {
+      "variant": "raw_dcc",
+      "battery": "CS2_35",
+      "seed": 211,
+      "checkpoint": "checkpoints/raw_dcc/CS2_35_211.pt",
+      "checkpoint_sha256": "2c9dbdb9fa87f25b71723526668e3983a8b814be9fe79da1d42355c59bac1ae6"
+    },
+    {
+      "variant": "raw_dcc",
+      "battery": "CS2_35",
+      "seed": 307,
+      "checkpoint": "checkpoints/raw_dcc/CS2_35_307.pt",
+      "checkpoint_sha256": "75d63bc146b2e7902ae75b50ec366964637a6ca8632db8a53a83147b9d2f3a55"
+    },
+    {
+      "variant": "raw_dcc",
+      "battery": "CS2_36",
+      "seed": 101,
+      "checkpoint": "checkpoints/raw_dcc/CS2_36_101.pt",
+      "checkpoint_sha256": "ccdf2b13a46f86fa3e0be628d75844e0f2cc04bcb5ef5227b30201ccbc042d35"
+    },
+    {
+      "variant": "raw_dcc",
+      "battery": "CS2_36",
+      "seed": 211,
+      "checkpoint": "checkpoints/raw_dcc/CS2_36_211.pt",
+      "checkpoint_sha256": "642309625abebd3f1d4e1cc23eae76b0e54b3156a251ec930c1afcc98ddcc76a"
+    },
+    {
+      "variant": "raw_dcc",
+      "battery": "CS2_36",
+      "seed": 307,
+      "checkpoint": "checkpoints/raw_dcc/CS2_36_307.pt",
+      "checkpoint_sha256": "c9624bb0206cdb28916d33095c015dd8646d45623e48eb45c019e584e1c68597"
+    },
+    {
+      "variant": "raw_dcc",
+      "battery": "CS2_37",
+      "seed": 101,
+      "checkpoint": "checkpoints/raw_dcc/CS2_37_101.pt",
+      "checkpoint_sha256": "31609a34896e8ce75bcdb3acd5813b29cec4642d4f44927d10312c258c5de232"
+    },
+    {
+      "variant": "raw_dcc",
+      "battery": "CS2_37",
+      "seed": 211,
+      "checkpoint": "checkpoints/raw_dcc/CS2_37_211.pt",
+      "checkpoint_sha256": "5debd9dbbe34f4e13b4d0ed5a2ea50b4532335193b23d3ed3f3670767991ebbf"
+    },
+    {
+      "variant": "raw_dcc",
+      "battery": "CS2_37",
+      "seed": 307,
+      "checkpoint": "checkpoints/raw_dcc/CS2_37_307.pt",
+      "checkpoint_sha256": "58c7e3bf2794c2b25e4e7750b5c1b0a418a710c7c0eaab78733c011a06ebf1a5"
+    },
+    {
+      "variant": "raw_dcc",
+      "battery": "CS2_38",
+      "seed": 101,
+      "checkpoint": "checkpoints/raw_dcc/CS2_38_101.pt",
+      "checkpoint_sha256": "fe0bfac13ebe857f1a0204512e0bad59b6980112cd20e36bc7ad673af7fbee73"
+    },
+    {
+      "variant": "raw_dcc",
+      "battery": "CS2_38",
+      "seed": 211,
+      "checkpoint": "checkpoints/raw_dcc/CS2_38_211.pt",
+      "checkpoint_sha256": "acc91b2d1ec086594d4a3e877a0f61f424de65f97de693a6a23e22b4ec546857"
+    },
+    {
+      "variant": "raw_dcc",
+      "battery": "CS2_38",
+      "seed": 307,
+      "checkpoint": "checkpoints/raw_dcc/CS2_38_307.pt",
+      "checkpoint_sha256": "2184ea369545d25406171518eece32243e04a7b8093040267c4769329a743238"
+    },
+    {
+      "variant": "raw_fixed_kan",
+      "battery": "CS2_35",
+      "seed": 101,
+      "checkpoint": "checkpoints/raw_fixed_kan/CS2_35_101.pt",
+      "checkpoint_sha256": "e5d6dc5197ccbe99029abb9afb0d5d6ab10b21350e8c1d39b1a105535a08296b"
+    },
+    {
+      "variant": "raw_fixed_kan",
+      "battery": "CS2_35",
+      "seed": 211,
+      "checkpoint": "checkpoints/raw_fixed_kan/CS2_35_211.pt",
+      "checkpoint_sha256": "f010de7afc359e6e24df3842a755e7db8817dec106614e61fc24dbbcabc2ba87"
+    },
+    {
+      "variant": "raw_fixed_kan",
+      "battery": "CS2_35",
+      "seed": 307,
+      "checkpoint": "checkpoints/raw_fixed_kan/CS2_35_307.pt",
+      "checkpoint_sha256": "b75a19fc05cff1931d53aa56002cad02112a8ea07ed756f29e5f4c64be7778a8"
+    },
+    {
+      "variant": "raw_fixed_kan",
+      "battery": "CS2_36",
+      "seed": 101,
+      "checkpoint": "checkpoints/raw_fixed_kan/CS2_36_101.pt",
+      "checkpoint_sha256": "9696ad2cbcb2bf7ac896a4d6b886702d9c428e2412daa557c5c0b82c52aeb3e3"
+    },
+    {
+      "variant": "raw_fixed_kan",
+      "battery": "CS2_36",
+      "seed": 211,
+      "checkpoint": "checkpoints/raw_fixed_kan/CS2_36_211.pt",
+      "checkpoint_sha256": "1183cf1a93ceb38a5c3d8e3986e1c1ac8afd5d0400e88b9a8f9044a89947d320"
+    },
+    {
+      "variant": "raw_fixed_kan",
+      "battery": "CS2_36",
+      "seed": 307,
+      "checkpoint": "checkpoints/raw_fixed_kan/CS2_36_307.pt",
+      "checkpoint_sha256": "877b11291730c3393a36a90e9879c49f6f762296a6bd1135beb150ef7e674f64"
+    },
+    {
+      "variant": "raw_fixed_kan",
+      "battery": "CS2_37",
+      "seed": 101,
+      "checkpoint": "checkpoints/raw_fixed_kan/CS2_37_101.pt",
+      "checkpoint_sha256": "c391aac8da9aff21cbab25aed1109248ba6f93d90b53bccc8db656ccacb18057"
+    },
+    {
+      "variant": "raw_fixed_kan",
+      "battery": "CS2_37",
+      "seed": 211,
+      "checkpoint": "checkpoints/raw_fixed_kan/CS2_37_211.pt",
+      "checkpoint_sha256": "933343ecdbeff40344cc91fc50d6b66390c53e990e4ae27914395cb38c330312"
+    },
+    {
+      "variant": "raw_fixed_kan",
+      "battery": "CS2_37",
+      "seed": 307,
+      "checkpoint": "checkpoints/raw_fixed_kan/CS2_37_307.pt",
+      "checkpoint_sha256": "46cc8a3c733f50cb63c65fe2255cfcb43157a6cec57bcc1739cdab1fff3dba48"
+    },
+    {
+      "variant": "raw_fixed_kan",
+      "battery": "CS2_38",
+      "seed": 101,
+      "checkpoint": "checkpoints/raw_fixed_kan/CS2_38_101.pt",
+      "checkpoint_sha256": "ffb61bdba620bd5556fa77fa1cc60e96c05fcabc28795563c4ed4e7613f6554d"
+    },
+    {
+      "variant": "raw_fixed_kan",
+      "battery": "CS2_38",
+      "seed": 211,
+      "checkpoint": "checkpoints/raw_fixed_kan/CS2_38_211.pt",
+      "checkpoint_sha256": "37fe7dbc526b69aa08fe936c9099e6229b76e6b005dee3cf4f858df096d0fcd4"
+    },
+    {
+      "variant": "raw_fixed_kan",
+      "battery": "CS2_38",
+      "seed": 307,
+      "checkpoint": "checkpoints/raw_fixed_kan/CS2_38_307.pt",
+      "checkpoint_sha256": "644ac13cce7061d7f233655ac2036a4c74dd5cb8ee453dd51bc4ebba9a066a58"
+    },
+    {
+      "variant": "raw_afgm_mlp",
+      "battery": "CS2_35",
+      "seed": 101,
+      "checkpoint": "checkpoints/raw_afgm_mlp/CS2_35_101.pt",
+      "checkpoint_sha256": "897ff317009b259fa43be1aa5e7457b86a566361fda946855281f522045109db"
+    },
+    {
+      "variant": "raw_afgm_mlp",
+      "battery": "CS2_35",
+      "seed": 211,
+      "checkpoint": "checkpoints/raw_afgm_mlp/CS2_35_211.pt",
+      "checkpoint_sha256": "c86b86c37513dc1e7cee772050bb0aea431eba50ebbd074085849c1c561cdb43"
+    },
+    {
+      "variant": "raw_afgm_mlp",
+      "battery": "CS2_35",
+      "seed": 307,
+      "checkpoint": "checkpoints/raw_afgm_mlp/CS2_35_307.pt",
+      "checkpoint_sha256": "b204184644a1c9e65f714db6798acf709bed624453c7d33bec74fcb0ab3aea24"
+    },
+    {
+      "variant": "raw_afgm_mlp",
+      "battery": "CS2_36",
+      "seed": 101,
+      "checkpoint": "checkpoints/raw_afgm_mlp/CS2_36_101.pt",
+      "checkpoint_sha256": "4ff0b20caf7fa0c478e4cee823db4ba5b2f7ba764421b4b7211dd5c0eb63daa5"
+    },
+    {
+      "variant": "raw_afgm_mlp",
+      "battery": "CS2_36",
+      "seed": 211,
+      "checkpoint": "checkpoints/raw_afgm_mlp/CS2_36_211.pt",
+      "checkpoint_sha256": "28c6908782860b056e316fc8176f5abc473ede75fc1c1967d894a3aaaf78c8e1"
+    },
+    {
+      "variant": "raw_afgm_mlp",
+      "battery": "CS2_36",
+      "seed": 307,
+      "checkpoint": "checkpoints/raw_afgm_mlp/CS2_36_307.pt",
+      "checkpoint_sha256": "2528bb4d9c86b80b4427adc9a494f9c8c3303e6f39418c2735643ad0e72e51b2"
+    },
+    {
+      "variant": "raw_afgm_mlp",
+      "battery": "CS2_37",
+      "seed": 101,
+      "checkpoint": "checkpoints/raw_afgm_mlp/CS2_37_101.pt",
+      "checkpoint_sha256": "a64ef6cdd6a16475ed2f89fcbb4213f103477956e7457f7923cda2343c1c0492"
+    },
+    {
+      "variant": "raw_afgm_mlp",
+      "battery": "CS2_37",
+      "seed": 211,
+      "checkpoint": "checkpoints/raw_afgm_mlp/CS2_37_211.pt",
+      "checkpoint_sha256": "f0799eb7f55b3f36364127b3f6f19bf8f133dcd2c1c1650d9c1156ef76d5ea0e"
+    },
+    {
+      "variant": "raw_afgm_mlp",
+      "battery": "CS2_37",
+      "seed": 307,
+      "checkpoint": "checkpoints/raw_afgm_mlp/CS2_37_307.pt",
+      "checkpoint_sha256": "ebd511967f70b023f0809c5fcb76e2318d68fb44dc84fa4a25c52756d6f446bd"
+    },
+    {
+      "variant": "raw_afgm_mlp",
+      "battery": "CS2_38",
+      "seed": 101,
+      "checkpoint": "checkpoints/raw_afgm_mlp/CS2_38_101.pt",
+      "checkpoint_sha256": "49c0f4920c9b4cda1cace15b86206466fdedfb5aabb514657855b141bb455ccc"
+    },
+    {
+      "variant": "raw_afgm_mlp",
+      "battery": "CS2_38",
+      "seed": 211,
+      "checkpoint": "checkpoints/raw_afgm_mlp/CS2_38_211.pt",
+      "checkpoint_sha256": "a57378f640992967024fc94948c42616ce3122688385b403b32a6a5ebb8ddc8f"
+    },
+    {
+      "variant": "raw_afgm_mlp",
+      "battery": "CS2_38",
+      "seed": 307,
+      "checkpoint": "checkpoints/raw_afgm_mlp/CS2_38_307.pt",
+      "checkpoint_sha256": "f57295dd59290d91b8da1d0ad405e0f9342a5f2f8f9286284cbe5caef44367df"
+    },
+    {
+      "variant": "raw_fixed_mlp",
+      "battery": "CS2_35",
+      "seed": 101,
+      "checkpoint": "checkpoints/raw_fixed_mlp/CS2_35_101.pt",
+      "checkpoint_sha256": "e6344312a87bb19e42f27a18cdb7468ae5a09740febcbf72f50a7f69804ec4de"
+    },
+    {
+      "variant": "raw_fixed_mlp",
+      "battery": "CS2_35",
+      "seed": 211,
+      "checkpoint": "checkpoints/raw_fixed_mlp/CS2_35_211.pt",
+      "checkpoint_sha256": "7a663741e487f94127a59359b7c856d2fa512c0c678091f9647f83d15408bf01"
+    },
+    {
+      "variant": "raw_fixed_mlp",
+      "battery": "CS2_35",
+      "seed": 307,
+      "checkpoint": "checkpoints/raw_fixed_mlp/CS2_35_307.pt",
+      "checkpoint_sha256": "0dd498cac3b0b94c99c717a2d6eb5fbc675313feedce73248edbe94d0e17724f"
+    },
+    {
+      "variant": "raw_fixed_mlp",
+      "battery": "CS2_36",
+      "seed": 101,
+      "checkpoint": "checkpoints/raw_fixed_mlp/CS2_36_101.pt",
+      "checkpoint_sha256": "01c5117f20da91a6aa88d5d89a381ee941c75e30ef12864a4e831223386d1d0c"
+    },
+    {
+      "variant": "raw_fixed_mlp",
+      "battery": "CS2_36",
+      "seed": 211,
+      "checkpoint": "checkpoints/raw_fixed_mlp/CS2_36_211.pt",
+      "checkpoint_sha256": "7f6b75ed9ac0a29c544a62da01ef75cc447bc3ff5bac2201f1f597eae1fcdad6"
+    },
+    {
+      "variant": "raw_fixed_mlp",
+      "battery": "CS2_36",
+      "seed": 307,
+      "checkpoint": "checkpoints/raw_fixed_mlp/CS2_36_307.pt",
+      "checkpoint_sha256": "371c951c0d1272ad6b7c84250872a442f3a56cdc1d47ada2114a5d26a4b98bc0"
+    },
+    {
+      "variant": "raw_fixed_mlp",
+      "battery": "CS2_37",
+      "seed": 101,
+      "checkpoint": "checkpoints/raw_fixed_mlp/CS2_37_101.pt",
+      "checkpoint_sha256": "2ca6ccdca84e854f8642c59a5bd5ceb28853795c851a1c57c69855305e0407b0"
+    },
+    {
+      "variant": "raw_fixed_mlp",
+      "battery": "CS2_37",
+      "seed": 211,
+      "checkpoint": "checkpoints/raw_fixed_mlp/CS2_37_211.pt",
+      "checkpoint_sha256": "76832ccc369b1de3ba0527b1d8dd8c659bf9ae2588a867fb292f111d859e8b5e"
+    },
+    {
+      "variant": "raw_fixed_mlp",
+      "battery": "CS2_37",
+      "seed": 307,
+      "checkpoint": "checkpoints/raw_fixed_mlp/CS2_37_307.pt",
+      "checkpoint_sha256": "292bf84922883cf2516045a1a471fa02dda88cf5d1b57ca65db15b8fa1b01a3f"
+    },
+    {
+      "variant": "raw_fixed_mlp",
+      "battery": "CS2_38",
+      "seed": 101,
+      "checkpoint": "checkpoints/raw_fixed_mlp/CS2_38_101.pt",
+      "checkpoint_sha256": "f39556ddbed0e1045eabe0c6ab31d7853cf184aa112bf59d680c826953cbdc6b"
+    },
+    {
+      "variant": "raw_fixed_mlp",
+      "battery": "CS2_38",
+      "seed": 211,
+      "checkpoint": "checkpoints/raw_fixed_mlp/CS2_38_211.pt",
+      "checkpoint_sha256": "02ea28a8a9dca15ed4f746641dc4493df1b46dc0f1c6371c044c1a7f9083951f"
+    },
+    {
+      "variant": "raw_fixed_mlp",
+      "battery": "CS2_38",
+      "seed": 307,
+      "checkpoint": "checkpoints/raw_fixed_mlp/CS2_38_307.pt",
+      "checkpoint_sha256": "f5ee38755e84e6d888893123355ef8253688fb1f7f329b52700b04065217eee3"
+    }
+  ],
+  "test_used_for_checkpoint_selection": false
+}
